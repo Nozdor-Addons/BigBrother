@@ -125,6 +125,8 @@ vars.SpellData.ccspells = {
 	5782, -- Fear
 	2094, -- Blind
 	51514, -- Hex
+	217832, -- Imprison
+	115078, -- Paralysis (Monk)
 }
 
 vars.SpellData.brezSpells = {
@@ -142,6 +144,7 @@ vars.SpellData.rezSpells = {
   50769, -- Revive (Druid)
   2006,  -- Resurrection (Priest)
   54732, -- Defibrillate (Engineer)
+  115178, -- Resuscitate (Monk)
 }
 
 vars.SpellData.tauntSpells = {
@@ -152,6 +155,8 @@ vars.SpellData.tauntSpells = {
   56222, -- Dark Command (Death Knight)
   49576, -- Death Grip (Death Knight)  
   20736, -- Distracting Shot (Hunter)  
+  373011, -- Torment (Demon Hunter)
+  115546, -- Provoke (Monk)
 }
 
 vars.SpellData.aoetauntSpells = {
