@@ -6,6 +6,7 @@
 ## Author: Адаптация под другой проект - Фалафель, fxpw / Адаптация под Nozdor - Альтруист
 ## X-Category: Raid
 ## X-Nozdor-DemonHunter: 1
+## X-Nozdor-Monk: 1
 ## X-Embeds: Ace2, RosterLib, FuBarPlugin-2.0
 ## OptionalDeps: Ace2, RosterLib, FuBarPlugin-2.0, FuBar2Broker
 ## SavedVariables: BigBrotherDB

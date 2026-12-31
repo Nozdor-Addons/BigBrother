@@ -31,6 +31,10 @@ local function convertIDstoNames(spellIDs)
     [60210] = uiversion >= 40000, -- Freezing Arrow Effect, removed 4.x (replaced with Freezing Trap)
     [59671] = uiversion >= 40000, -- Challenging Howl (Warlock), removed 4.x
     [217832] = true, -- Imprison (Demon Hunter), only on clients with the class
+    [373011] = true, -- Torment (Demon Hunter)
+    [115078] = true, -- Paralysis (Monk)
+    [115178] = true, -- Resuscitate (Monk)
+    [115546] = true, -- Provoke (Monk)
   }
   for _, v in ipairs(spellIDs) do
 	local spellName = GetSpellInfo(v)
